@@ -1,0 +1,5 @@
+2025-10-17 04:32:04.471 [info] Default formatter is set to null for workspace /home/tjsghs69
+2025-10-17 04:32:04.476 [info] Test server listening.
+2025-10-17 04:32:04.481 [info] Python interpreter path: /bin/python3
+2025-10-17 04:32:08.739 [info] Starting Pylance language server.
+2025-10-17 04:32:21.366 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py

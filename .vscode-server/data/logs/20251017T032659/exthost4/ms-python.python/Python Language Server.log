@@ -1,0 +1,17 @@
+2025-10-17 04:32:06.361 [info] (Client) Pylance async client (2024.3.2) started with python extension (2024.2.1)
+2025-10-17 04:32:08.640 [info] [Info  - 04:32:08] (6421) Pylance language server 2024.3.2 (pyright version 1.1.351, commit 87171fbf) starting
+2025-10-17 04:32:08.664 [info] [Info  - 04:32:08] (6421) Server root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-17 04:32:08.664 [info] [Info  - 04:32:08] (6421) Starting service instance "tjsghs69"
+2025-10-17 04:32:08.876 [info] [Info  - 04:32:08] (6421) Setting pythonPath for service "tjsghs69": "/bin/python3"
+2025-10-17 04:32:08.877 [info] [Info  - 04:32:08] (6421) Setting environmentName for service "tjsghs69": "3.7.3 (global)"
+2025-10-17 04:32:09.002 [info] [Info  - 04:32:09] (6421) Assuming Python version 3.7
+2025-10-17 04:32:09.309 [info] [Info  - 04:32:09] (6421) Found 1 source file
+2025-10-17 04:32:11.591 [info] [Info  - 04:32:11] (6421) Background analysis(1) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-17 04:32:11.603 [info] [Info  - 04:32:11] (6421) Background analysis(1) started
+2025-10-17 04:32:12.082 [info] [Info  - 04:32:12] (6421) Indexer background runner(2) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist (index)
+2025-10-17 04:32:12.083 [info] [Info  - 04:32:12] (6421) Indexing(2) started
+2025-10-17 04:32:14.915 [info] [Info  - 04:32:14] (6421) [BG(1)] Long operation: analyzing: file:///home/tjsghs69/Desktop/p1/p1.py (3030ms)
+2025-10-17 04:32:16.008 [info] [Info  - 04:32:16] (6421) [IDX(2)] Long operation: scan packages file:///home/tjsghs69 (3892ms)
+2025-10-17 04:32:16.009 [info] [Info  - 04:32:16] (6421) scanned(2) 115 files over 1 exec env
+2025-10-17 04:32:20.617 [info] [Info  - 04:32:20] (6421) indexed(2) 40 files over 1 exec env
+2025-10-17 04:32:21.077 [info] [Info  - 04:32:21] (6421) Indexing finished(2).

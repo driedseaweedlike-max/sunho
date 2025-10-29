@@ -1,0 +1,15 @@
+2025-10-29 09:36:48.587 [info] Extension host with pid 4012 started
+2025-10-29 09:36:48.587 [error] Error: EEXIST: file already exists, open '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b/vscode.lock'
+2025-10-29 09:36:48.612 [info] Lock '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b/vscode.lock': Could not acquire lock, checking if the file is stale.
+2025-10-29 09:36:48.648 [info] Lock '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b/vscode.lock': The pid 2055 appears to be gone.
+2025-10-29 09:36:48.648 [info] Lock '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b/vscode.lock': Deleting a stale lock.
+2025-10-29 09:36:48.760 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-10-29 09:36:48.813 [info] Lock '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b/vscode.lock': Lock acquired.
+2025-10-29 09:36:48.852 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-10-29 09:36:48.854 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-10-29 09:36:49.724 [info] Eager extensions activated
+2025-10-29 09:36:49.725 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-10-29 09:36:49.727 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-10-29 09:37:09.120 [info] Extension host terminating: received terminate message from renderer
+2025-10-29 09:37:09.123 [info] Lock '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-10-29 09:37:09.224 [info] Extension host with pid 4012 exiting with code 0

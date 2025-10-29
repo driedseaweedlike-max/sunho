@@ -1,0 +1,7 @@
+2025-10-24 04:18:19.084 [info] Default formatter is set to null for workspace /home/tjsghs69/Desktop/p1
+2025-10-24 04:18:19.084 [info] Test server listening.
+2025-10-24 04:18:19.084 [info] Python interpreter path: /bin/python3
+2025-10-24 04:18:21.671 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p11.py
+2025-10-24 04:18:23.837 [info] Starting Pylance language server.
+2025-10-24 04:21:49.540 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p2.py
+2025-10-24 04:21:49.756 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p2.py

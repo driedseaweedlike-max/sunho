@@ -1,0 +1,20 @@
+2025-10-29 09:05:42.283 [info] (Client) Pylance async client (2024.3.2) started with python extension (2024.2.1)
+2025-10-29 09:05:44.758 [info] [Info  - 09:05:44] (1480) Pylance language server 2024.3.2 (pyright version 1.1.351, commit 87171fbf) starting
+2025-10-29 09:05:44.767 [info] [Info  - 09:05:44] (1480) Server root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-29 09:05:44.770 [info] [Info  - 09:05:44] (1480) Starting service instance "p1"
+2025-10-29 09:05:45.011 [info] [Info  - 09:05:45] (1480) Setting pythonPath for service "p1": "/bin/python3"
+2025-10-29 09:05:45.012 [info] [Info  - 09:05:45] (1480) Setting environmentName for service "p1": "3.7.3 (global)"
+2025-10-29 09:05:45.183 [info] [Info  - 09:05:45] (1480) Assuming Python version 3.7
+2025-10-29 09:05:45.661 [info] [Info  - 09:05:45] (1480) Found 4 source files
+2025-10-29 09:05:47.684 [info] [Info  - 09:05:47] (1480) Background analysis(1) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-29 09:05:47.690 [info] [Info  - 09:05:47] (1480) Background analysis(1) started
+2025-10-29 09:05:49.064 [info] [Info  - 09:05:49] (1480) Indexer background runner(2) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist (index)
+2025-10-29 09:05:49.069 [info] [Info  - 09:05:49] (1480) Indexing(2) started
+2025-10-29 09:05:53.641 [info] [Info  - 09:05:53] (1480) [IDX(2)] Long operation: scan packages file:///home/tjsghs69/Desktop/p1 (4547ms)
+2025-10-29 09:05:53.642 [info] [Info  - 09:05:53] (1480) scanned(2) 115 files over 1 exec env
+2025-10-29 09:05:58.450 [info] [Info  - 09:05:58] (1480) indexed(2) 40 files over 1 exec env
+2025-10-29 09:05:58.919 [info] [Info  - 09:05:58] (1480) Indexing finished(2).
+2025-10-29 09:13:13.189 [info] [Info  - 09:13:13] (1480) Found 5 source files
+2025-10-29 09:13:53.346 [info] [Info  - 09:13:53] (1480) Found 6 source files
+2025-10-29 09:16:40.754 [info] [Info  - 09:16:40] (1480) Found 7 source files
+2025-10-29 09:19:30.060 [info] [Info  - 09:19:30] (1480) Found 6 source files

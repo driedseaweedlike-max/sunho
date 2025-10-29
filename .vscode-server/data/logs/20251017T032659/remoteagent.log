@@ -1,0 +1,64 @@
+2025-10-17 03:26:59.659 [info] 
+
+
+
+
+2025-10-17 03:26:59.719 [info] Extension host agent started.
+2025-10-17 03:26:59.968 [info] [127.0.0.1][ba48cf43][ManagementConnection] New connection established.
+2025-10-17 03:27:00.007 [info] [127.0.0.1][a49586c6][ExtensionHostConnection] New connection established.
+2025-10-17 03:27:00.396 [info] [127.0.0.1][a49586c6][ExtensionHostConnection] <1891> Launched Extension Host Process.
+2025-10-17 03:27:44.849 [info] [127.0.0.1][ba48cf43][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-10-17 03:27:45.027 [info] [127.0.0.1][a49586c6][ExtensionHostConnection] <1891> Extension Host Process exited with code: 0, signal: null.
+2025-10-17 03:27:45.028 [info] Cancelling previous shutdown timeout
+2025-10-17 03:27:45.028 [info] Last EH closed, waiting before shutting down
+2025-10-17 03:27:52.345 [info] Got delay-shutdown request while in shutdown timeout, delaying
+2025-10-17 03:27:52.346 [info] Cancelling previous shutdown timeout
+2025-10-17 03:27:52.529 [info] [127.0.0.1][0aca9560][ManagementConnection] New connection established.
+2025-10-17 03:27:52.615 [info] [127.0.0.1][e1b1e0da][ExtensionHostConnection] New connection established.
+2025-10-17 03:27:52.635 [info] [127.0.0.1][e1b1e0da][ExtensionHostConnection] <2055> Launched Extension Host Process.
+2025-10-17 03:27:55.123 [error] CodeExpectedError: Could not find pty on pty host
+    at A.U (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:43:32377)
+    at A.updateTitle (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:43:27509)
+    at T.<computed> (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:43:22735)
+    at Object.call (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:34:5041)
+    at g.s (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:32:5153)
+    at g.q (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:32:4662)
+    at a.value (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:32:4064)
+    at i.y (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:27:1906)
+    at i.fire (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:27:2123)
+    at process.ce (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:25:10117)
+    at process.emit (node:events:513:28)
+    at emit (node:internal/child_process:937:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-10-17 03:28:42.522 [info] Getting Manifest... ms-python.python
+2025-10-17 03:28:42.940 [info] Getting Manifest... ms-python.python
+2025-10-17 03:28:43.235 [info] Installing extension: ms-python.python
+2025-10-17 03:28:43.241 [info] Extensions is already requested to install ms-python.python
+2025-10-17 03:28:46.680 [info] Getting Manifest... ms-python.vscode-pylance
+2025-10-17 03:28:48.151 [info] Getting Manifest... ms-python.debugpy
+2025-10-17 03:28:48.474 [info] Installing extension: ms-python.vscode-pylance ms-python.python
+2025-10-17 03:28:48.475 [info] Installing extension: ms-python.debugpy ms-python.python
+2025-10-17 03:29:04.962 [info] Extension signature is verified: ms-python.debugpy
+2025-10-17 03:29:08.402 [info] Extracted extension to file:///home/tjsghs69/.vscode-server/extensions/ms-python.debugpy-2024.0.0-linux-armhf: ms-python.debugpy
+2025-10-17 03:29:08.430 [info] Renamed to /home/tjsghs69/.vscode-server/extensions/ms-python.debugpy-2024.0.0-linux-armhf
+2025-10-17 03:29:08.440 [info] Extracting extension completed. ms-python.debugpy
+2025-10-17 03:29:23.761 [info] Extension signature is verified: ms-python.python
+2025-10-17 03:29:35.451 [info] Extracted extension to file:///home/tjsghs69/.vscode-server/extensions/ms-python.python-2024.2.1: ms-python.python
+2025-10-17 03:29:35.476 [info] Renamed to /home/tjsghs69/.vscode-server/extensions/ms-python.python-2024.2.1
+2025-10-17 03:29:35.505 [info] Extracting extension completed. ms-python.python
+2025-10-17 03:30:31.939 [info] Extension signature is verified: ms-python.vscode-pylance
+2025-10-17 03:30:47.596 [info] Extracted extension to file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2: ms-python.vscode-pylance
+2025-10-17 03:30:47.887 [info] Renamed to /home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2
+2025-10-17 03:30:47.901 [info] Extracting extension completed. ms-python.vscode-pylance
+2025-10-17 03:30:47.927 [info] Extension installed successfully: ms-python.debugpy
+2025-10-17 03:30:47.928 [info] Extension installed successfully: ms-python.python
+2025-10-17 03:30:47.928 [info] Extension installed successfully: ms-python.vscode-pylance
+2025-10-17 03:32:52.347 [info] New EH opened, aborting shutdown
+2025-10-17 04:28:21.257 [info] [127.0.0.1][2c96f3b1][ManagementConnection] New connection established.
+2025-10-17 04:28:21.281 [info] [127.0.0.1][b6ee1610][ExtensionHostConnection] New connection established.
+2025-10-17 04:28:21.302 [info] [127.0.0.1][b6ee1610][ExtensionHostConnection] <5707> Launched Extension Host Process.
+2025-10-17 04:31:45.318 [info] [127.0.0.1][2c96f3b1][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-10-17 04:31:45.483 [info] [127.0.0.1][b6ee1610][ExtensionHostConnection] <5707> Extension Host Process exited with code: 0, signal: null.
+2025-10-17 04:31:55.890 [info] [127.0.0.1][3fe42742][ManagementConnection] New connection established.
+2025-10-17 04:31:55.903 [info] [127.0.0.1][f402178c][ExtensionHostConnection] New connection established.
+2025-10-17 04:31:55.924 [info] [127.0.0.1][f402178c][ExtensionHostConnection] <6288> Launched Extension Host Process.

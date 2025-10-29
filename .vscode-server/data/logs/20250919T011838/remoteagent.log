@@ -1,0 +1,10 @@
+2025-09-19 01:18:38.815 [info] 
+
+
+
+
+2025-09-19 01:18:38.889 [info] Extension host agent started.
+2025-09-19 01:18:39.117 [info] [127.0.0.1][7ca02e31][ManagementConnection] New connection established.
+2025-09-19 01:18:39.121 [info] [127.0.0.1][665454b9][ExtensionHostConnection] New connection established.
+2025-09-19 01:18:39.561 [info] [127.0.0.1][665454b9][ExtensionHostConnection] <1568> Launched Extension Host Process.
+2025-09-19 01:23:38.898 [info] New EH opened, aborting shutdown

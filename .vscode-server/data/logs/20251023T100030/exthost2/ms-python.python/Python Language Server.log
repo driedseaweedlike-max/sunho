@@ -1,0 +1,20 @@
+2025-10-23 10:01:18.724 [info] (Client) Pylance async client (2024.3.2) started with python extension (2024.2.1)
+2025-10-23 10:01:21.061 [info] [Info  - 10:01:20] (1591) Pylance language server 2024.3.2 (pyright version 1.1.351, commit 87171fbf) starting
+2025-10-23 10:01:21.063 [info] [Info  - 10:01:21] (1591) Server root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-23 10:01:21.063 [info] [Info  - 10:01:21] (1591) Starting service instance "p1"
+2025-10-23 10:01:21.293 [info] [Info  - 10:01:21] (1591) Setting pythonPath for service "p1": "/bin/python3"
+2025-10-23 10:01:21.294 [info] [Info  - 10:01:21] (1591) Setting environmentName for service "p1": "3.7.3 (global)"
+2025-10-23 10:01:21.436 [info] [Info  - 10:01:21] (1591) Assuming Python version 3.7
+2025-10-23 10:01:21.875 [info] [Info  - 10:01:21] (1591) Found 1 source file
+2025-10-23 10:01:23.849 [info] [Info  - 10:01:23] (1591) Background analysis(1) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-23 10:01:23.865 [info] [Info  - 10:01:23] (1591) Background analysis(1) started
+2025-10-23 10:01:24.821 [info] [Info  - 10:01:24] (1591) Indexer background runner(2) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist (index)
+2025-10-23 10:01:24.822 [info] [Info  - 10:01:24] (1591) Indexing(2) started
+2025-10-23 10:01:27.007 [info] [Info  - 10:01:27] (1591) [BG(1)] Long operation: analyzing: file:///home/tjsghs69/Desktop/p1/p1.py (2807ms)
+2025-10-23 10:01:28.921 [info] [Info  - 10:01:28] (1591) [IDX(2)] Long operation: scan packages file:///home/tjsghs69/Desktop/p1 (4062ms)
+2025-10-23 10:01:28.921 [info] [Info  - 10:01:28] (1591) scanned(2) 115 files over 1 exec env
+2025-10-23 10:01:37.095 [info] [Info  - 10:01:37] (1591) [IDX(2)] Long operation: index execution environment file:///home/tjsghs69/Desktop/p1 (3496ms)
+2025-10-23 10:01:37.133 [info] [Info  - 10:01:37] (1591) [IDX(2)] Long operation: index packages file:///home/tjsghs69/Desktop/p1 (3633ms)
+2025-10-23 10:01:37.133 [info] [Info  - 10:01:37] (1591) indexed(2) 40 files over 1 exec env
+2025-10-23 10:01:37.640 [info] [Info  - 10:01:37] (1591) Indexing finished(2).
+2025-10-23 10:22:22.662 [info] [Info  - 10:22:22] (1591) Found 2 source files

@@ -1,0 +1,18 @@
+2025-10-24 04:18:21.214 [info] (Client) Pylance async client (2024.3.2) started with python extension (2024.2.1)
+2025-10-24 04:18:23.759 [info] [Info  - 04:18:23] (1442) Pylance language server 2024.3.2 (pyright version 1.1.351, commit 87171fbf) starting
+2025-10-24 04:18:23.763 [info] [Info  - 04:18:23] (1442) Server root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-24 04:18:23.764 [info] [Info  - 04:18:23] (1442) Starting service instance "p1"
+2025-10-24 04:18:23.981 [info] [Info  - 04:18:23] (1442) Setting pythonPath for service "p1": "/bin/python3"
+2025-10-24 04:18:23.982 [info] [Info  - 04:18:23] (1442) Setting environmentName for service "p1": "3.7.3 (global)"
+2025-10-24 04:18:24.125 [info] [Info  - 04:18:24] (1442) Assuming Python version 3.7
+2025-10-24 04:18:24.584 [info] [Info  - 04:18:24] (1442) Found 2 source files
+2025-10-24 04:18:26.592 [info] [Info  - 04:18:26] (1442) Background analysis(1) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-24 04:18:26.770 [info] [Info  - 04:18:26] (1442) Background analysis(1) started
+2025-10-24 04:18:27.592 [info] [Info  - 04:18:27] (1442) Indexer background runner(2) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist (index)
+2025-10-24 04:18:27.593 [info] [Info  - 04:18:27] (1442) Indexing(2) started
+2025-10-24 04:18:29.672 [info] [Info  - 04:18:29] (1442) [BG(1)] Long operation: analyzing: file:///home/tjsghs69/Desktop/p1/p11.py (2711ms)
+2025-10-24 04:18:31.696 [info] [Info  - 04:18:31] (1442) [IDX(2)] Long operation: scan packages file:///home/tjsghs69/Desktop/p1 (4073ms)
+2025-10-24 04:18:31.833 [info] [Info  - 04:18:31] (1442) scanned(2) 115 files over 1 exec env
+2025-10-24 04:18:36.423 [info] [Info  - 04:18:36] (1442) indexed(2) 40 files over 1 exec env
+2025-10-24 04:18:36.949 [info] [Info  - 04:18:36] (1442) Indexing finished(2).
+2025-10-24 04:20:51.479 [info] [Info  - 04:20:51] (1442) Found 3 source files

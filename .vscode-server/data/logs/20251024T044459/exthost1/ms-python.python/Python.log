@@ -1,0 +1,24 @@
+2025-10-29 09:05:40.695 [info] Default formatter is set to null for workspace /home/tjsghs69/Desktop/p1
+2025-10-29 09:05:40.695 [info] Test server listening.
+2025-10-29 09:05:40.695 [info] Python interpreter path: /bin/python3
+2025-10-29 09:05:44.858 [info] Starting Pylance language server.
+2025-10-29 09:13:17.244 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/lab7w1.py
+2025-10-29 09:13:17.803 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/lab7w1.py
+2025-10-29 09:13:18.189 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/lab7w1.py
+2025-10-29 09:13:32.393 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w1.py
+2025-10-29 09:14:13.782 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:14:14.172 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:14:45.439 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:15:16.299 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:15:33.363 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:15:34.188 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:15:34.725 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:15:59.768 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:16:18.294 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:17:02.023 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/lab7w3.py
+2025-10-29 09:17:02.882 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/lab7w3.py
+2025-10-29 09:17:03.375 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w3.py
+2025-10-29 09:17:19.677 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w3.py
+2025-10-29 09:17:27.562 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w3.py
+2025-10-29 09:17:58.696 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w2.py
+2025-10-29 09:19:00.832 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/lab7w1.py

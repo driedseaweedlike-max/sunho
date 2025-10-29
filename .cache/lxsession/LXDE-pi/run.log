@@ -1,0 +1,4350 @@
+** Message: 10:57:51.697: environement.vala:58: Exporting primary_variable
+** Message: 10:57:51.697: environement.vala:59: desktop_environnement XDG_CURRENT_DESKTOP
+** Message: 10:57:51.697: environement.vala:150: confir_dirs is null, export : /etc/xdg
+** Message: 10:57:51.697: environement.vala:184: Exporting XDG_CONFIG_DIRS
+** Message: 10:57:51.697: environement.vala:218: custom_data :
+** Message: 10:57:51.697: environement.vala:219: data_dirs :/usr/share/fkms:/usr/local/share:/usr/share/raspi-ui-overrides:/usr/share:/usr/share/gdm:/var/lib/menu-xdg
+** Message: 10:57:51.697: environement.vala:220: data_dirs not null, export : /usr/share/fkms:/usr/local/share:/usr/share/raspi-ui-overrides:/usr/share:/usr/share/gdm:/var/lib/menu-xdg
+** Message: 10:57:51.697: environement.vala:225: Exporting XDG_DATA_DIRS
+** Message: 10:57:51.698: utils.vala:138: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 10:57:51.701: utils.vala:144: System system path location : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+** Message: 10:57:51.701: utils.vala:148: Final file used : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+** Message: 10:57:51.701: utils.vala:39: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 10:57:51.701: utils.vala:45: System system path location : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+
+** (lxsession:584): WARNING **: 10:57:51.702: utils.vala:70: No such file or directory
+** Message: 10:57:51.702: settings.vala:540: Key file does not have key “iGtk/ColorScheme” in group “GTK”
+** Message: 10:57:51.702: settings.vala:540: Key file does not have key “windows_manager/command” in group “Session”
+** Message: 10:57:51.702: settings.vala:540: Key file does not have key “panel/command” in group “Session”
+** Message: 10:57:51.702: settings.vala:540: Key file does not have key “dock/command” in group “Session”
+** Message: 10:57:51.702: settings.vala:540: Key file does not have key “file_manager/command” in group “Session”
+** Message: 10:57:51.702: settings.vala:540: Key file does not have key “desktop_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “launcher_manager/autostart” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “composite_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “im1/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “im2/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “widget1/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “notification/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “keybindings/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “im_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “screensaver/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “power_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “audio_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “workspace_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “screenshot_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “message_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “upgrade_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “updates_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “updates_manager/timeout” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “crash_manager/command” in group “Session”
+** Message: 10:57:51.703: settings.vala:540: Key file does not have key “crash_manager/dev_mode” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “crash_manager/timeout” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “upstart_user_session” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “proxy_manager/http” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “a11y/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “xrandr/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “network_gui/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “webbrowser/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “email/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “pdf_reader/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “video_player/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “audio_player/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “images_display/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “text_editor/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “archive/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “charmap/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “calculator/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “spreadsheet/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “bittorent/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “document/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “webcam/command” in group “Session”
+** Message: 10:57:51.704: settings.vala:540: Key file does not have key “burn/command” in group “Session”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “notes/command” in group “Session”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “disk_utility/command” in group “Session”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “tasks/command” in group “Session”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have group “Keymap”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “laptop_mode” in group “State”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “gnome” in group “Dbus”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “type” in group “Environment”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “ubuntu_menuproxy” in group “Environment”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “toolkit_integration” in group “Environment”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “gtk/overlay_scrollbar_disable” in group “Environment”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “qt/force_theme” in group “Environment”
+** Message: 10:57:51.705: settings.vala:540: Key file does not have key “qt/platform” in group “Environment”
+** Message: 10:57:51.706: settings.vala:462: Monitoring: /etc/xdg/lxsession/LXDE-pi/desktop.conf
+** Message: 10:57:51.706: settings.vala:470: Desktop file is not in config home, monitoring creation of it
+** Message: 10:57:51.706: settings.vala:485: Monitoring home path: /home/tjsghs69/.config/lxsession/LXDE-pi/desktop.conf
+** Message: 10:57:51.706: environement.vala:79: Exporting variable
+** Message: 10:57:51.706: environement.vala:80: desktop_environnement XDG_CURRENT_DESKTOP
+** Message: 10:57:51.706: environement.vala:177: custom_config :
+** Message: 10:57:51.706: environement.vala:178: config_dirs :/etc/xdg
+** Message: 10:57:51.706: environement.vala:179: confir_dirs not null, export : /etc/xdg
+** Message: 10:57:51.706: environement.vala:184: Exporting XDG_CONFIG_DIRS
+** Message: 10:57:51.706: environement.vala:218: custom_data :
+** Message: 10:57:51.706: environement.vala:219: data_dirs :/usr/share/fkms:/usr/local/share:/usr/share/raspi-ui-overrides:/usr/share:/usr/share/gdm:/var/lib/menu-xdg
+** Message: 10:57:51.706: environement.vala:220: data_dirs not null, export : /usr/share/fkms:/usr/local/share:/usr/share/raspi-ui-overrides:/usr/share:/usr/share/gdm:/var/lib/menu-xdg
+** Message: 10:57:51.706: environement.vala:225: Exporting XDG_DATA_DIRS
+** Message: 10:57:51.706: utils.vala:39: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 10:57:51.706: utils.vala:45: System system path location : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+
+** (lxsession:584): WARNING **: 10:57:51.707: utils.vala:70: No such file or directory
+** Message: 10:57:51.707: environement.vala:254: No entry in [Environment_variable]. Key file does not have group “Environment_variable”
+** Message: 10:57:51.711: utils.vala:138: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 10:57:51.711: utils.vala:144: System system path location : /etc/xdg/lxsession/LXDE-pi/conffiles.conf
+** Message: 10:57:51.711: utils.vala:148: Final file used : /etc/xdg/lxsession/LXDE-pi/conffiles.conf
+** Message: 10:57:51.711: options.vala:164: Activate xsettings_manager build-in
+** Message: 10:57:51.712: utils.vala:39: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 10:57:51.712: utils.vala:45: System system path location : /etc/xdg/lxsession/LXDE-pi/desktop.conf
+
+** (lxsession:584): WARNING **: 10:57:51.712: utils.vala:70: No such file or directory
+xprop:  no such property "_NET_NUMBER_OF_DESKTOPS"
+xprop:  no such property "_NET_DESKTOP_NAMES"
+** Message: 10:57:51.731: app.vala:721: polkit separate
+** Message: 10:57:51.731: app.vala:721: polkit separate
+** Message: 10:57:51.743: app.vala:76: Launching lxpolkit 
+** Message: 10:57:51.743: utils.vala:138: Config system location : /etc/xdg/lxsession/LXDE-pi
+** Message: 10:57:51.743: utils.vala:144: System system path location : /etc/xdg/lxsession/LXDE-pi/autostart
+** Message: 10:57:51.743: utils.vala:148: Final file used : /etc/xdg/lxsession/LXDE-pi/autostart
+** Message: 10:57:51.743: autostart.vala:42: Autostart path : /etc/xdg/lxsession/LXDE-pi/autostart
+** Message: 10:57:51.758: app.vala:76: Launching lxpanel 
+** Message: 10:57:51.793: app.vala:76: Launching pcmanfm 
+
+** (lxsession:584): WARNING **: 10:57:51.811: app.vala:86: Failed to execute child process “xscreensaver” (No such file or directory)
+
+** (lxsession:584): WARNING **: 10:57:51.812: app.vala:87: Error when launching xscreensaver
+** Message: 10:57:51.831: options.vala:107: Create build-in Clipboard
+** Message: 10:57:51.833: main.vala:441: Check keymap_mode (null)
+** Message: 10:57:51.839: app.vala:76: Launching /usr/bin/ssh-agent 
+SSH_AUTH_SOCK=/tmp/ssh-BRhgFQtMVfae/agent.655; export SSH_AUTH_SOCK;
+SSH_AGENT_PID=657; export SSH_AGENT_PID;
+echo Agent pid 657;
+** Message: 10:57:51.989: x-terminal-emulator has very limited support, consider choose another terminal
+** Message: 10:57:52.016: app.vala:130: /usr/bin/ssh-agent exit with this type of exit: 0
+** Message: 10:57:52.084: x-terminal-emulator has very limited support, consider choose another terminal
+grep: /home/tjsghs69/.config/lxpanel/LXDE-pi/panels/*: No such file or directory
+Openbox-Message: Unable to find a valid menu file "/usr/share/lxde/openbox/menu.xml"
+** Message: 10:57:53.699: Connecting ...
+** Message: 10:57:53.699: Status changed to down
+Unit pt-device-manager.service could not be found.
+
+** (lxpanel:647): WARNING **: 10:57:54.128: Battery 0 not found
+** Message: 10:57:54.701: Status changed to opened
+** Message: 10:57:54.701: Connected to dhcpcd-8.1.2
+** Message: 10:57:54.702: Status changed to connecting
+** Message: 10:57:54.702: eth0: Link is down
+** Message: 10:57:54.702: wlan0: Associated with sseono
+** Message: 10:57:54.703: wlan0: WPA status connected
+** Message: 10:57:54.703: wlan0: Received scan results
+** Message: 10:57:57.509: wlan0: Configured 192.168.137.28/24
+** Message: 10:57:57.509: Status changed to connected
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.539: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.540: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.545: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.546: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.546: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.546: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.546: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.546: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.546: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.546: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.547: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.548: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.549: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.550: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.551: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.554: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.554: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.555: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.556: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.557: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.558: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.559: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.559: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.559: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.559: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.559: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.559: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.559: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.559: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.559: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.560: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.564: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.564: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.564: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.564: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.564: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.564: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.564: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.565: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.565: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.574: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.575: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.576: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.577: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.577: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.577: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.577: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.577: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.577: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.577: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.582: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.582: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.582: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.582: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.582: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.582: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.582: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.582: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.582: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.583: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.584: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.585: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.586: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.587: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.588: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.589: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.590: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.591: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.592: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.593: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.594: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.595: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.596: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.751: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.758: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.758: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.758: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.759: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.760: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.761: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.762: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.763: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.764: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.764: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.764: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.764: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.764: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.764: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.764: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.764: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.765: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.766: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.767: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.768: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.769: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.770: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.771: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.772: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.773: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.774: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.775: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.776: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.777: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.778: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.779: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.780: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.781: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.782: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.783: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.784: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.785: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.786: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.787: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.788: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.789: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.790: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.791: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.792: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.792: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.792: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.792: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.792: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.792: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.792: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.792: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.793: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.794: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.795: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.796: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.797: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.798: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.799: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.800: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.801: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.802: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.803: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.804: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.805: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.806: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.807: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.808: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.809: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.810: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.811: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.812: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.813: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.814: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.815: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.816: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.817: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.818: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.819: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.820: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.821: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.822: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.823: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.824: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.825: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.826: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.827: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.828: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.829: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.830: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.831: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.832: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.833: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.834: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.834: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.834: got unmount for unknown desktop item
+
+** (pcmanfm:649): WARNING **: 11:13:53.834: got unmount for unknown desktop item
+** Message: 11:14:28.795: wlan0: Received scan results
+** Message: 11:15:28.801: wlan0: Received scan results
+** Message: 11:16:28.736: wlan0: Received scan results
+** Message: 11:17:28.800: wlan0: Received scan results
+** Message: 11:18:28.743: wlan0: Received scan results
+** Message: 11:19:28.814: wlan0: Received scan results
+** Message: 11:20:28.800: wlan0: Received scan results
+** Message: 11:21:28.810: wlan0: Received scan results
+** Message: 11:22:28.806: wlan0: Received scan results
+** Message: 11:23:28.798: wlan0: Received scan results
+** Message: 11:24:28.808: wlan0: Received scan results

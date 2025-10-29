@@ -1,0 +1,16 @@
+2025-10-24 04:24:38.260 [info] Default formatter is set to null for workspace /home/tjsghs69/Desktop/p1
+2025-10-24 04:24:38.260 [info] Test server listening.
+2025-10-24 04:24:38.260 [info] Python interpreter path: /bin/python3
+2025-10-24 04:24:42.445 [info] Starting Pylance language server.
+2025-10-24 04:24:47.352 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p11.py
+2025-10-24 04:24:47.584 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p11.py
+2025-10-24 04:25:16.970 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p2.py
+2025-10-24 04:26:38.442 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p3.py
+2025-10-24 04:26:38.470 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p3.py
+2025-10-24 04:28:13.654 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p3.py
+2025-10-24 04:29:03.983 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p2.py
+2025-10-24 04:29:18.781 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p3.py
+2025-10-24 04:34:31.808 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p3.py
+2025-10-24 04:34:31.870 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p3.py
+2025-10-24 04:43:20.210 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p3.py
+2025-10-24 04:43:20.218 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p3.py

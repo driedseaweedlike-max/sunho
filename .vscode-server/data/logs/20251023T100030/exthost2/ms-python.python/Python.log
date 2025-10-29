@@ -1,0 +1,28 @@
+2025-10-23 10:01:17.401 [info] Default formatter is set to null for workspace /home/tjsghs69/Desktop/p1
+2025-10-23 10:01:17.406 [info] Test server listening.
+2025-10-23 10:01:17.828 [info] Python interpreter path: /bin/python3
+2025-10-23 10:01:17.982 [warning] Retry failed, storage update failed for key PYTHON_GLOBAL_STORAGE_KEYS
+2025-10-23 10:01:17.982 [warning] Retry failed, storage update failed for key PYTHON_WORKSPACE_STORAGE_KEYS
+2025-10-23 10:01:17.983 [warning] Retry failed, storage update failed for key PYTHON_WORKSPACE_STORAGE_KEYS
+2025-10-23 10:01:17.983 [warning] Retry failed, storage update failed for key PYTHON_WORKSPACE_STORAGE_KEYS
+2025-10-23 10:01:21.135 [info] Starting Pylance language server.
+2025-10-23 10:01:52.460 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:13:02.930 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:13:05.796 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:13:07.794 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:19:58.002 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:19:58.861 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:21:14.887 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:21:33.410 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:21:39.799 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:22:30.427 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p11.py
+2025-10-23 10:22:31.554 [info] Discover tests for workspace name: p1 - uri: /home/tjsghs69/Desktop/p1/p11.py
+2025-10-23 10:22:55.341 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p11.py
+2025-10-23 10:23:58.583 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:24:09.636 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:24:12.372 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:24:20.061 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:24:25.200 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:24:30.866 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:24:44.746 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py
+2025-10-23 10:25:19.153 [info] Send text to terminal: /bin/python3 /home/tjsghs69/Desktop/p1/p1.py

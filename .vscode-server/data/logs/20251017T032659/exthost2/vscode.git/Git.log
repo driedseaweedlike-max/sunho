@@ -1,0 +1,52 @@
+2025-10-17 03:27:57.848 [info] Log level: Info
+2025-10-17 03:27:57.848 [info] Validating found git in: "git"
+2025-10-17 03:27:57.848 [info] Using git "2.20.1" from "git"
+2025-10-17 03:27:57.848 [info] > git rev-parse --show-toplevel [12ms]
+2025-10-17 03:27:57.848 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:57.848 [info] > git rev-parse --show-toplevel [7ms]
+2025-10-17 03:27:57.848 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:57.851 [info] > git rev-parse --show-toplevel [5ms]
+2025-10-17 03:27:57.851 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:57.871 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-17 03:27:57.872 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:57.901 [info] > git rev-parse --show-toplevel [15ms]
+2025-10-17 03:27:57.901 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:57.922 [info] > git rev-parse --show-toplevel [6ms]
+2025-10-17 03:27:57.922 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:57.941 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-17 03:27:57.941 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:57.960 [info] > git rev-parse --show-toplevel [5ms]
+2025-10-17 03:27:57.960 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:57.978 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-17 03:27:57.978 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:57.995 [info] > git rev-parse --show-toplevel [3ms]
+2025-10-17 03:27:57.995 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:58.013 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-17 03:27:58.013 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:58.032 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-17 03:27:58.032 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:58.049 [info] > git rev-parse --show-toplevel [3ms]
+2025-10-17 03:27:58.049 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:58.066 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-17 03:27:58.066 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:58.084 [info] > git rev-parse --show-toplevel [3ms]
+2025-10-17 03:27:58.084 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:58.100 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-17 03:27:58.100 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:58.117 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-17 03:27:58.117 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:27:58.134 [info] > git rev-parse --show-toplevel [3ms]
+2025-10-17 03:27:58.134 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:28:24.688 [info] > git rev-parse --show-toplevel [10ms]
+2025-10-17 03:28:24.689 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:29:06.986 [info] > git rev-parse --show-toplevel [4ms]
+2025-10-17 03:29:06.986 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:29:07.650 [info] > git rev-parse --show-toplevel [5ms]
+2025-10-17 03:29:07.650 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:29:34.861 [info] > git rev-parse --show-toplevel [5ms]
+2025-10-17 03:29:34.861 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:29:35.905 [warning] Failed to get repository realpath for: "/home/tjsghs69/.vscode-server/extensions/.840a2746-ed60-4c40-bd45-5b524bed3184/pythonFiles/lib/python/debugpy/_vendored/pydevd/pydevd_attach_to_process/linux_and_mac/". Error: ENOENT: no such file or directory, realpath '/home/tjsghs69/.vscode-server/extensions/.840a2746-ed60-4c40-bd45-5b524bed3184/pythonFiles/lib/python/debugpy/_vendored/pydevd/pydevd_attach_to_process/linux_and_mac/'
+2025-10-17 03:30:48.439 [info] > git rev-parse --show-toplevel [3ms]
+2025-10-17 03:30:48.439 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 03:32:16.780 [info] > git rev-parse --show-toplevel [9ms]
+2025-10-17 03:32:16.782 [info] fatal: not a git repository (or any of the parent directories): .git

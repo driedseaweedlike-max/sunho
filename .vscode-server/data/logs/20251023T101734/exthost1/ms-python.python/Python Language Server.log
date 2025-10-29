@@ -1,0 +1,35 @@
+2025-10-24 04:03:11.759 [info] (Client) Pylance async client (2024.3.2) started with python extension (2024.2.1)
+2025-10-24 04:03:14.173 [info] [Info  - 04:03:13] (1436) Pylance language server 2024.3.2 (pyright version 1.1.351, commit 87171fbf) starting
+2025-10-24 04:03:14.176 [info] [Info  - 04:03:14] (1436) Server root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-24 04:03:14.176 [info] [Info  - 04:03:14] (1436) Starting service instance "p1"
+2025-10-24 04:03:14.386 [info] [Info  - 04:03:14] (1436) Setting pythonPath for service "p1": "/bin/python3"
+2025-10-24 04:03:14.388 [info] [Info  - 04:03:14] (1436) Setting environmentName for service "p1": "3.7.3 (global)"
+2025-10-24 04:03:14.527 [info] [Info  - 04:03:14] (1436) Assuming Python version 3.7
+2025-10-24 04:03:15.000 [info] [Info  - 04:03:15] (1436) Found 2 source files
+2025-10-24 04:03:16.842 [info] [Info  - 04:03:16] (1436) Background analysis(1) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-24 04:03:16.856 [info] [Info  - 04:03:16] (1436) Background analysis(1) started
+2025-10-24 04:03:18.117 [info] [Info  - 04:03:18] (1436) Indexer background runner(2) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist (index)
+2025-10-24 04:03:18.118 [info] [Info  - 04:03:18] (1436) Indexing(2) started
+2025-10-24 04:03:20.034 [info] [Info  - 04:03:20] (1436) [BG(1)] Long operation: analyzing: file:///home/tjsghs69/Desktop/p1/p1.py (2777ms)
+2025-10-24 04:03:22.204 [info] [Info  - 04:03:22] (1436) [IDX(2)] Long operation: scan packages file:///home/tjsghs69/Desktop/p1 (3994ms)
+2025-10-24 04:03:22.205 [info] [Info  - 04:03:22] (1436) scanned(2) 115 files over 1 exec env
+2025-10-24 04:03:27.121 [info] [Info  - 04:03:27] (1436) indexed(2) 40 files over 1 exec env
+2025-10-24 04:03:27.665 [info] [Info  - 04:03:27] (1436) Indexing finished(2).
+2025-10-24 04:15:21.336 [info] [Error - 04:15:21] Server process exited with code 0.
+2025-10-24 04:15:21.875 [info] (Client) Pylance async client (2024.3.2) started with python extension (2024.2.1)
+2025-10-24 04:15:24.097 [info] [Info  - 04:15:24] (2177) Pylance language server 2024.3.2 (pyright version 1.1.351, commit 87171fbf) starting
+2025-10-24 04:15:24.098 [info] [Info  - 04:15:24] (2177) Server root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-24 04:15:24.133 [info] [Info  - 04:15:24] (2177) Starting service instance "p1"
+2025-10-24 04:15:24.315 [info] [Info  - 04:15:24] (2177) Setting pythonPath for service "p1": "/bin/python3"
+2025-10-24 04:15:24.316 [info] [Info  - 04:15:24] (2177) Setting environmentName for service "p1": "3.7.3 (global)"
+2025-10-24 04:15:24.468 [info] [Info  - 04:15:24] (2177) Assuming Python version 3.7
+2025-10-24 04:15:24.777 [info] [Info  - 04:15:24] (2177) Found 2 source files
+2025-10-24 04:15:26.557 [info] [Info  - 04:15:26] (2177) Background analysis(1) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist
+2025-10-24 04:15:26.567 [info] [Info  - 04:15:26] (2177) Background analysis(1) started
+2025-10-24 04:15:27.242 [info] [Info  - 04:15:27] (2177) Indexer background runner(2) root directory: file:///home/tjsghs69/.vscode-server/extensions/ms-python.vscode-pylance-2024.3.2/dist (index)
+2025-10-24 04:15:27.242 [info] [Info  - 04:15:27] (2177) Indexing(2) started
+2025-10-24 04:15:29.547 [info] [Info  - 04:15:29] (2177) [BG(1)] Long operation: analyzing: file:///home/tjsghs69/Desktop/p1/p1.py (2684ms)
+2025-10-24 04:15:31.067 [info] [Info  - 04:15:31] (2177) [IDX(2)] Long operation: scan packages file:///home/tjsghs69/Desktop/p1 (3800ms)
+2025-10-24 04:15:31.067 [info] [Info  - 04:15:31] (2177) scanned(2) 115 files over 1 exec env
+2025-10-24 04:15:35.901 [info] [Info  - 04:15:35] (2177) indexed(2) 40 files over 1 exec env
+2025-10-24 04:15:36.365 [info] [Info  - 04:15:36] (2177) Indexing finished(2).

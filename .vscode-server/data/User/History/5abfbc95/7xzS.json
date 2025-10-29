@@ -1,0 +1,6 @@
+{
+    "update.mode": "none",
+    "remote.SSH.remotePlatform": {
+        "192.168.137.229": "linux"
+    }
+}

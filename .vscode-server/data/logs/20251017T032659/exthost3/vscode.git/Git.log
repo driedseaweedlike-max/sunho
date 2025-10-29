@@ -1,0 +1,45 @@
+2025-10-17 04:28:30.511 [info] Log level: Info
+2025-10-17 04:28:30.511 [info] Validating found git in: "git"
+2025-10-17 04:28:30.511 [info] Using git "2.20.1" from "git"
+2025-10-17 04:28:30.511 [info] > git rev-parse --show-toplevel [15ms]
+2025-10-17 04:28:30.511 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.511 [info] > git rev-parse --show-toplevel [81ms]
+2025-10-17 04:28:30.511 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.511 [info] > git rev-parse --show-toplevel [280ms]
+2025-10-17 04:28:30.511 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.511 [info] > git rev-parse --show-toplevel [52ms]
+2025-10-17 04:28:30.511 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.511 [info] > git rev-parse --show-toplevel [7ms]
+2025-10-17 04:28:30.511 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.511 [info] > git rev-parse --show-toplevel [12ms]
+2025-10-17 04:28:30.511 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.518 [info] > git rev-parse --show-toplevel [9ms]
+2025-10-17 04:28:30.518 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.632 [info] > git rev-parse --show-toplevel [11ms]
+2025-10-17 04:28:30.632 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.671 [info] > git rev-parse --show-toplevel [8ms]
+2025-10-17 04:28:30.672 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.896 [info] > git rev-parse --show-toplevel [40ms]
+2025-10-17 04:28:30.897 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:30.941 [info] > git rev-parse --show-toplevel [19ms]
+2025-10-17 04:28:30.942 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:31.169 [info] > git rev-parse --show-toplevel [200ms]
+2025-10-17 04:28:31.169 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:31.197 [info] > git rev-parse --show-toplevel [6ms]
+2025-10-17 04:28:31.197 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:31.224 [info] > git rev-parse --show-toplevel [7ms]
+2025-10-17 04:28:31.224 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:31.262 [info] > git rev-parse --show-toplevel [19ms]
+2025-10-17 04:28:31.262 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:31.327 [info] > git rev-parse --show-toplevel [8ms]
+2025-10-17 04:28:31.327 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:31.354 [info] > git rev-parse --show-toplevel [6ms]
+2025-10-17 04:28:31.354 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:31.393 [info] > git rev-parse --show-toplevel [17ms]
+2025-10-17 04:28:31.393 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:31.418 [info] > git rev-parse --show-toplevel [6ms]
+2025-10-17 04:28:31.418 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:28:31.444 [info] > git rev-parse --show-toplevel [6ms]
+2025-10-17 04:28:31.444 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-10-17 04:31:35.674 [info] > git rev-parse --show-toplevel [10ms]
+2025-10-17 04:31:35.674 [info] fatal: not a git repository (or any of the parent directories): .git

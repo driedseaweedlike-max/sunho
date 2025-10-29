@@ -1,0 +1,52 @@
+2025-10-24 04:44:59.979 [info] 
+
+
+
+
+2025-10-24 04:45:00.039 [info] Extension host agent started.
+2025-10-24 04:45:00.286 [info] [127.0.0.1][aeeb85cf][ManagementConnection] New connection established.
+2025-10-24 04:45:00.293 [info] [127.0.0.1][157b1a3d][ExtensionHostConnection] New connection established.
+2025-10-24 04:45:00.822 [info] [127.0.0.1][157b1a3d][ExtensionHostConnection] <1238> Launched Extension Host Process.
+2025-10-29 09:10:30.920 [info] New EH opened, aborting shutdown
+2025-10-29 09:36:28.719 [info] [127.0.0.1][9f9f6369][ManagementConnection] New connection established.
+2025-10-29 09:36:28.734 [info] [127.0.0.1][e262a9ca][ExtensionHostConnection] New connection established.
+2025-10-29 09:36:28.752 [info] [127.0.0.1][e262a9ca][ExtensionHostConnection] <3905> Launched Extension Host Process.
+2025-10-29 09:36:31.690 [error] CodeExpectedError: Could not find pty on pty host
+    at A.U (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:43:32377)
+    at A.updateTitle (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:43:27509)
+    at T.<computed> (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:43:22735)
+    at Object.call (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:34:5041)
+    at g.s (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:32:5153)
+    at g.q (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:32:4662)
+    at a.value (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:32:4064)
+    at i.y (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:27:1906)
+    at i.fire (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:27:2123)
+    at process.ce (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:25:10117)
+    at process.emit (node:events:513:28)
+    at emit (node:internal/child_process:937:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-10-29 09:36:40.264 [info] [127.0.0.1][9f9f6369][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-10-29 09:36:40.385 [info] [127.0.0.1][e262a9ca][ExtensionHostConnection] <3905> Extension Host Process exited with code: 0, signal: null.
+2025-10-29 09:36:46.454 [info] [127.0.0.1][9c2a5dab][ManagementConnection] New connection established.
+2025-10-29 09:36:46.501 [info] [127.0.0.1][57b735ba][ExtensionHostConnection] New connection established.
+2025-10-29 09:36:46.528 [info] [127.0.0.1][57b735ba][ExtensionHostConnection] <4012> Launched Extension Host Process.
+2025-10-29 09:36:48.968 [error] CodeExpectedError: Could not find pty on pty host
+    at A.U (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:43:32377)
+    at A.updateTitle (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:43:27509)
+    at T.<computed> (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:43:22735)
+    at Object.call (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:34:5041)
+    at g.s (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:32:5153)
+    at g.q (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:32:4662)
+    at a.value (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:32:4064)
+    at i.y (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:27:1906)
+    at i.fire (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:27:2123)
+    at process.ce (/home/tjsghs69/.vscode-server/bin/8b3775030ed1a69b13e4f4c628c612102e30a681/out/vs/platform/terminal/node/ptyHostMain.js:25:10117)
+    at process.emit (node:events:513:28)
+    at emit (node:internal/child_process:937:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-10-29 09:37:09.129 [info] [127.0.0.1][9c2a5dab][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-10-29 09:37:09.243 [info] [127.0.0.1][57b735ba][ExtensionHostConnection] <4012> Extension Host Process exited with code: 0, signal: null.
+2025-10-29 09:46:49.541 [info] [127.0.0.1][aeeb85cf][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-10-29 09:46:49.729 [info] [127.0.0.1][157b1a3d][ExtensionHostConnection] <1238> Extension Host Process exited with code: 0, signal: null.
+2025-10-29 09:46:49.729 [info] Last EH closed, waiting before shutting down
+2025-10-29 09:51:49.731 [info] Last EH closed, shutting down

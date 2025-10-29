@@ -1,0 +1,15 @@
+2025-10-17 04:31:58.376 [info] Extension host with pid 6288 started
+2025-10-17 04:31:58.376 [error] Error: EEXIST: file already exists, open '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b/vscode.lock'
+2025-10-17 04:31:58.398 [info] Lock '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b/vscode.lock': Could not acquire lock, checking if the file is stale.
+2025-10-17 04:31:58.441 [info] Lock '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b/vscode.lock': The lock does not look stale, elapsed: 167 ms, giving up.
+2025-10-17 04:31:58.525 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2025-10-17 04:31:58.530 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python'
+2025-10-17 04:31:58.532 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-10-17 04:32:00.018 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-10-17 04:32:00.084 [info] Lock '/home/tjsghs69/.vscode-server/data/User/workspaceStorage/f48f20189551657bf1bf86a3fee26e9b-1/vscode.lock': Lock acquired.
+2025-10-17 04:32:01.045 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-10-17 04:32:01.047 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-10-17 04:32:02.225 [info] Eager extensions activated
+2025-10-17 04:32:02.227 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-10-17 04:32:02.239 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-10-17 04:32:02.718 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
